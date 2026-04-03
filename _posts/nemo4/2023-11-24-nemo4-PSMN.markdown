@@ -8,7 +8,7 @@ title: Building and Running XIOS and NEMO4 on PSMN with partition E5.
 categories:
 - nemo4
 ---
-We take the first step of downloading, compiling and testing XIOS and NEMO4 code on PSMN. This is a post based on an installation made by Cerasela Calugaru. Thank you Cerasela !
+We take the first step of downloading, compiling and testing XIOS and NEMO4 code on PSMN (debian13). This is a post based on an installation made by Cerasela Calugaru. Thank you Cerasela !
 {: .notice}
 
 Pre-requisites:
@@ -25,9 +25,9 @@ Suggested reading:
 
 ## Installing XIOS
 
-Log-into PSMN into a E5 partition node. Set-up your environment with:
+Log-into PSMN into a partition node (e.g., Lake). Set-up your environment with:
 {% highlight bash %}
-module use /applis/PSMN/debian11/E5/modules/all/
+module use /applis/PSMN/debian13/E5/modules/all/
 module load netCDF-Fortran/4.6.1-gompi-2023a
 {% endhighlight %}
 
@@ -39,7 +39,7 @@ svn co http://forge.ipsl.jussieu.fr/ioserver/svn/XIOS/trunk XIOS
 Now we need to create `arch` files to indicate the options we want when we will compile XIOS. First we will create a `.path` file:
 {% highlight bash %}
 cd XIOS/arch/
-vi arch-X64_PSMN_E5.path
+vi arch-X64_PSMN.path
 {% endhighlight %}
 and write:
 {% highlight bash %}
@@ -62,7 +62,7 @@ OASIS_LIB="-lpsmile.MPI1 -lscrip -lmct -lmpeu"
 
 Then, we will create a `.fcm` file:
 {% highlight bash %}
-vi arch-X64_PSMN_E5.fcm
+vi arch-X64_PSMN.fcm
 {% endhighlight %}
 and write:
 {% highlight bash %}
@@ -90,25 +90,25 @@ and write:
 
 Finally, we will create a `.env` file:
 {% highlight bash %}
-vi arch-X64_PSMN_E5.env
+vi arch-X64_PSMN.env
 {% endhighlight %}
 and then write:
 {% highlight bash %}
 module purge
-module use /applis/PSMN/debian11/E5/modules/all/
+module use /applis/PSMN/debian13/E5/modules/all/
 module load netCDF-Fortran/4.6.1-gompi-2023a
 export HDF5_INC_DIR=$HDF5_DIR/include
 export HDF5_LIB_DIR=$HDF5_DIR/lib
-export NETCDFF_INCDIR=/applis/PSMN/debian11/E5/software/netCDF-Fortran/4.6.1-gompi-2023a/include
-export NETCDFF_LIBDIR=/applis/PSMN/debian11/E5/software/netCDF-Fortran/4.6.1-gompi-2023a/lib
-export NETCDF_INC_DIR=/applis/PSMN/debian11/E5/software/netCDF/4.9.2-gompi-2023a/include
-export NETCDF_LIB_DIR=/applis/PSMN/debian11/E5/software/netCDF/4.9.2-gompi-2023a/lib
+export NETCDFF_INCDIR=/applis/PSMN/debian13/E5/software/netCDF-Fortran/4.6.1-gompi-2023a/include
+export NETCDFF_LIBDIR=/applis/PSMN/debian13/E5/software/netCDF-Fortran/4.6.1-gompi-2023a/lib
+export NETCDF_INC_DIR=/applis/PSMN/debian13/E5/software/netCDF/4.9.2-gompi-2023a/include
+export NETCDF_LIB_DIR=/applis/PSMN/debian13/E5/software/netCDF/4.9.2-gompi-2023a/lib
 {% endhighlight %}
 
-Now we will compile XIOS with the options we just created:
+Now we will compile XIOS with the options we just created (parallelized here with 4 processors):
 {% highlight bash %}
 cd ..
-./make_xios --arch X64_PSMN_E5
+./make_xios --arch X64_PSMN --job 4
 {% endhighlight %}
 
 To test XIOS:
@@ -129,29 +129,29 @@ cd nemo_4.2.1/
 
 If not already done do:
 {% highlight bash %}
-module use /applis/PSMN/debian11/E5/modules/all/
+module use /applis/PSMN/debian13/E5/modules/all/
 module load netCDF-Fortran/4.6.1-gompi-2023a
 {% endhighlight %}
 
 Then:
 {% highlight bash %}
-source XIOS/bin/fcm_env.sh
+source XIOS/bin/fcm_env.ksh
 {% endhighlight %}
 
 As in the installation of XIOS, we need to modifiate some `arch` files that contain Fortran options for the compilation of NEMO:
 {% highlight bash %}
 cd arch
-cp arch-linux_gfortran.fcm arch-PSMN_E5.fcm
-vi arch-PSMN_E5.fcm
+cp arch-linux_gfortran.fcm arch-PSMN.fcm
+vi arch-PSMN.fcm
 {% endhighlight %}
 
 Uncomment and modify these 4 lines:
-> Note that you need to specify in the last line the path where you installed XIOS. In my case it was in my home folder `/home/lsaddier`
+> Note that you need to specify in the last line the path where you installed XIOS. In my case it was in my folder `/home/lsaddier/nemo/models`
 {% highlight bash %}
 %HDF5_HOME           $HDF5_DIR
-%NCDF_C_HOME         /applis/PSMN/debian11/E5/software/netCDF/4.9.2-gompi-2023a
-%NCDF_F_HOME         /applis/PSMN/debian11/E5/software/netCDF-Fortran/4.6.1-gompi-2023a
-%XIOS_HOME           /home/lsaddier/XIOS
+%NCDF_C_HOME         /applis/PSMN/debian13/E5/software/netCDF/4.9.2-gompi-2023a
+%NCDF_F_HOME         /applis/PSMN/debian13/E5/software/netCDF-Fortran/4.6.1-gompi-2023a
+%XIOS_HOME           /home/lsaddier/nemo/models/XIOS
 {% endhighlight %}
 
 On the `%FCFLAGS` line, add a last argument:
@@ -162,7 +162,7 @@ On the `%FCFLAGS` line, add a last argument:
 Then we are ready to compile NEMO. Let's try with the `GYRE_PISCES` configuration:
 {% highlight bash %}
 cd ..
-./makenemo -m 'PSMN_E5' -r 'GYRE_PISCES' -n 'MY_GYRE_PISCES'
+./makenemo -m 'PSMN' -r 'GYRE_PISCES' -n 'MY_GYRE_PISCES'
 {% endhighlight %}
 
 Finally you can test the execution of NEMO (here with 4 processors):
