@@ -4,7 +4,7 @@ comments: true
 date: 2023-11-23 00:30:00+00:00
 layout: post
 slug: nemo4-PSMN-E5-01
-title: Building and Running XIOS and NEMO4 on PSMN (ENS de Lyon HPC) with partition E5.
+title: Building and Running XIOS and NEMO4 on PSMN (ENS de Lyon HPC).
 categories:
 - nemo4
 ---
