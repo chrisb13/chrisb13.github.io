@@ -59,17 +59,13 @@ kramdown:
 owner:
   name: Christopher Bull
   avatar: bio-photo.jpeg
-  bio: "Aspiring Oceanographer at Northumbria University. Big data python enthusiast. Outdoor adventurer."
-  email: 'christopher.bull@northumbria.ac.uk'
+  bio: "Ocean Model Team Lead at ACCESS-NRI. Open science and ocean model enthusiast. Outdoor adventurer."
+  email: 'chris.bull@anu.edu.au'
   disqus-shortname: chrisbulloceano
   twitter: ChrisBullOceanO 
   facebook: #username
   google:
     plus: #username
-    analytics: 
-      provider: "google-gtag"
-      google:
-          tracking_id: "UA-120355693-1"
     verify: 
     ad-client: 
     ad-slot: 

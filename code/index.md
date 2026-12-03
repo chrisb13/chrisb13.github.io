@@ -7,7 +7,27 @@ slug: code
 title: code
 ---
 
-The following is some code I've writen or contributed to, all on [GitHub](http://www.github.com/chrisb13):
+Most of my work happens in the open on [GitHub](https://github.com/chrisb13), mostly in the [ACCESS-NRI](https://github.com/ACCESS-NRI) and [ACCESS Community Hub](https://github.com/ACCESS-Community-Hub) organisations (around 900 contributions in the past year).
+
+## Community projects (contributors welcome!)
+
+ * [Decoding ACCESS-OM3](https://decoding-access-om3.readthedocs.io/) ([GitHub](https://github.com/ACCESS-Community-Hub/decoding-om3)): an open-source project to fearlessly peer inside the ACCESS-OM3 ocean–sea ice model, from the theory to how it is implemented in MOM6. To get write access, [open an issue](https://github.com/ACCESS-Community-Hub/decoding-om3/issues/new).
+
+ * [MOM6 idealised configurations](https://mom6-idealised-configs.readthedocs.io/) ([GitHub](https://github.com/ACCESS-Community-Hub/mom6-idealised-configs)): a community repository for using and sharing idealised MOM6 ocean model configurations.
+
+## ACCESS-NRI
+
+ * [access-om3-configs](https://github.com/ACCESS-NRI/access-om3-configs): ACCESS-OM3 MOM6-CICE6 ocean–sea ice model configurations (with optional WW3 waves and WOMBAT biogeochemistry).
+
+ * [ACCESS-OM3](https://github.com/ACCESS-NRI/ACCESS-OM3): the ACCESS-OM3 model build (spack) configuration.
+
+ * [access-om3-paper-1](https://github.com/ACCESS-Community-Hub/access-om3-paper-1) and [access-cm3-paper-1](https://github.com/ACCESS-Community-Hub/access-cm3-paper-1): open plotting notebooks and discussion for the ACCESS-OM3 and ACCESS-CM3 model description/evaluation papers.
+
+ * [access-model-mkfigs](https://github.com/ACCESS-NRI/access-model-mkfigs): evaluation figure workflow tools for ACCESS model paper repositories.
+
+## Older personal projects
+
+The following is some code I've written or contributed to:
 
  * [mkmov](http://www.github.com/chrisb13/mkmov) is designed to make a movie from a NetCDF file or stitch together a series of *.png files. Interface is by command line and everything is done in one line! [Documentation is here](http://cbull.info/mkmov).
 
