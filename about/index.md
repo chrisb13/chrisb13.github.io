@@ -26,20 +26,12 @@ Before joining ACCESS-NRI in 2024, I spent six years in the United Kingdom study
 [My PhD at UNSW](https://www.unsworks.unsw.edu.au/permalink/f/5gm2j3/unsworks_51220) (2018, Australia) focused on how Australia's boundary currents are connected, under what mechanisms/timescales they vary and how their circulation could change in the future.
 
 ## Code and open source
-Most of my day-to-day work happens in the open on [GitHub](https://github.com/chrisb13) (around 900 contributions in the past year), mostly in the [ACCESS-NRI](https://github.com/ACCESS-NRI) and [ACCESS Community Hub](https://github.com/ACCESS-Community-Hub) organisations. Things I help look after include:
+Most of my day-to-day work happens in the open on [GitHub](https://github.com/chrisb13) (around 900 contributions in the past year), mostly in the [ACCESS-NRI](https://github.com/ACCESS-NRI) and [ACCESS Community Hub](https://github.com/ACCESS-Community-Hub) organisations. Two community projects I lead, where **contributors are very welcome**:
 
-* [access-om3-configs](https://github.com/ACCESS-NRI/access-om3-configs): ACCESS-OM3 MOM6-CICE6 ocean–sea ice model configurations (with optional WW3 waves and WOMBAT biogeochemistry).
-* [ACCESS-OM3](https://github.com/ACCESS-NRI/ACCESS-OM3): the ACCESS-OM3 model build (spack) configuration.
-* [access-om3-paper-1](https://github.com/ACCESS-Community-Hub/access-om3-paper-1) and [access-cm3-paper-1](https://github.com/ACCESS-Community-Hub/access-cm3-paper-1): open plotting notebooks and discussion for the ACCESS-OM3 and ACCESS-CM3 model description/evaluation papers.
-* [access-model-mkfigs](https://github.com/ACCESS-NRI/access-model-mkfigs): evaluation figure workflow tools for ACCESS model paper repositories.
-* [decoding-om3](https://github.com/ACCESS-Community-Hub/decoding-om3): an open-source project to fearlessly peer inside OM3 (open an issue to get involved).
+* [Decoding ACCESS-OM3](https://decoding-access-om3.readthedocs.io/): an open-source project to fearlessly peer inside the ACCESS-OM3 ocean–sea ice model, from the theory to how it is implemented in MOM6.
+* [MOM6 idealised configurations](https://mom6-idealised-configs.readthedocs.io/): a community repository for using and sharing idealised MOM6 ocean model configurations.
 
-Some older personal projects:
-
-* [mkmov](https://github.com/chrisb13/mkmov): python movie maker for NetCDF files.
-* [mkpaper](https://github.com/chrisb13/mkpaper): python library for compiling a PDF or Word doc of figures.
-* [imgtrkr](https://github.com/chrisb13/imgtrkr): python package to record (and find) how a PNG image was created.
-* [BUILD_CONFIG_NEMO](https://github.com/chrisb13/BUILD_CONFIG_NEMO): Fortran tools to create a regional configuration of NEMO (fork of [nicojourdain/BUILD_CONFIG_NEMO](https://github.com/nicojourdain/BUILD_CONFIG_NEMO)).
+To get involved, open an issue on [decoding-om3](https://github.com/ACCESS-Community-Hub/decoding-om3) or [mom6-idealised-configs](https://github.com/ACCESS-Community-Hub/mom6-idealised-configs), or get in touch. See the [code page](/code/) for the other projects I work on, including the ACCESS-OM3 configurations and model papers.
 
 ## Students
 PhD students interested in ocean modelling and research software engineering are encouraged to apply to the [ACCESS-NRI PhD Internship Program](https://www.access-nri.org.au/phd-internship-program/). It offers enrolled PhD students a 3-month placement working on climate model development, testing and release, matched with a project and mentors at ACCESS-NRI. Please get in touch if you are interested in working with the Ocean Model Team.
