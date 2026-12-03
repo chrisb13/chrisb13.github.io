@@ -8,9 +8,19 @@ slug: pubs
 title: publications
 ---
 
-* Drijfhout, S.S., **Bull**, C. Y. S., Hewitt, H. et al. An Amundsen Sea source of decadal temperature changes on the Antarctic continental shelf. Ocean Dynamics (2023). [LINK](https://link.springer.com/article/10.1007/s10236-023-01587-3)
+A full and up-to-date list is on my [ORCID profile](https://orcid.org/0000-0001-8362-3446) and [Google Scholar](https://scholar.google.com.au/citations?user=8eGy7tgAAAAJ&hl=en).
 
-* **Bull**, C. Y. S., Munday, D. R., Jenkins, A. Influence of topography and winds on the distribution of water masses on the Antarctic Continental Shelf. Authorea (preprint). 2023. [LINK](https://www.authorea.com/users/22198/articles/659291-influence-of-topography-and-winds-on-the-distribution-of-water-masses-on-the-antarctic-continental-shelf).
+* Yung, C. K., Asay-Davis, X. S., Adcroft, A., **Bull**, C. Y. S., et al. (2026). Results of the second Ice Shelf–Ocean Model Intercomparison Project (ISOMIP+). The Cryosphere, 20, 2053–2088. [LINK](https://doi.org/10.5194/tc-20-2053-2026)
+
+* Saddier, L., Herbert, C., **Bull**, C. Y. S., Couston, L.-A. (2026). Irreversible transitions of the ocean circulation in Antarctic ice-shelf cavities. Geophysical Research Letters, 53, e2025GL118278. [LINK](https://doi.org/10.1029/2025GL118278)
+
+* **Bull**, C. Y. S., Munday, D. R., Jenkins, A. (2025). Influence of topography and winds on the distribution of water masses on the Antarctic Continental Shelf. Journal of Physical Oceanography, 55(9), 1451–1473. [LINK](https://doi.org/10.1175/JPO-D-24-0092.1)
+
+* **Bull**, C. Y. S., Munday, D. R., Jenkins, A. (2025). Influence of freshwater fluxes and topography on the distribution of water masses on the Antarctic Continental Shelf. Journal of Geophysical Research: Oceans, 130, e2024JC021644. [LINK](https://doi.org/10.1029/2024JC021644)
+
+* Jin, J., Payne, A. J., **Bull**, C. Y. S. (2025). Current reversal leads to regime change in the Amery Ice Shelf cavity in the 21st century. The Cryosphere, 19, 1873–1896. [LINK](https://doi.org/10.5194/tc-19-1873-2025)
+
+* Drijfhout, S.S., **Bull**, C. Y. S., Hewitt, H. et al. An Amundsen Sea source of decadal temperature changes on the Antarctic continental shelf. Ocean Dynamics (2023). [LINK](https://link.springer.com/article/10.1007/s10236-023-01587-3)
 
 * Rosier, S. H. R., **Bull**, C. Y. S., Woo, W. L., and Gudmundsson, G. H.: Predicting ocean-induced ice-shelf melt rates using deep learning, The Cryosphere, 17, 499–518, 2023. [LINK](https://tc.copernicus.org/articles/17/499/2023/tc-17-499-2023.html)
 

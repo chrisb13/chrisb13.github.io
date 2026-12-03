@@ -10,37 +10,58 @@ wordpress_id: 57
 ---
 
 ## I am ...
-A faculty member [Northumbria University](https://research.northumbria.ac.uk/coldandpalaeo/) within the research peak [The Future of Ice on Earth](https://www.northumbria.ac.uk/research/1/our-peaks-of-excellence/the-future-of-ice-on-earth/), interested in the ocean circulation as it relates to Antarctica's ice shelves. 
+The Leader of the Ocean Model Team at [ACCESS-NRI](https://www.access-nri.org.au/) (the Australian Earth System Simulator National Research Infrastructure), based in Canberra, Australia.
 
-Chris studies Antarctic ocean ice-shelf interactions using numerical models as a tool to improve our understanding of observed or modelled phenomena. Chris is working with [David Munday](https://www.bas.ac.uk/profile/danday/) and Prof [Adrian Jenkins](https://researchportal.northumbria.ac.uk/en/researchers/adrian-jenkins(36b8a5bd-7f4d-4455-ae66-c09f899e8558).html) in the European Horizon 2020 research project [TiPACC](https://www.tipaccs.eu/). 
+The ACCESS-NRI Ocean Model Team develops modelling infrastructure for the ocean component of the [ACCESS](https://www.access-nri.org.au/) models used by the Australian climate and weather community. The tools we build are guided by the needs of the Australian research community, largely through the [COSIMA](https://cosima.org.au/) Working Group, for which I am the ACCESS-NRI liaison.
 
-The overall aim of TiPACCs is to assess the likelihood of large and abrupt near-future changes in the contribution of the Antarctic Ice Sheet to global sea level, caused by tipping points in the Antarctic continental shelf seas and the Antarctic Ice Sheet. We are interested in improving our understanding of the dynamics associated with an ‘Ocean Tipping Point’ or the possibility of the Antarctic continental shelf seas changing from cold to warm states. Here's a TiPACCs primer:
+I like to peer inside the internals of ocean models because they encode our understanding of the ocean, often using innovative solutions to challenging problems; models are then a heuristic for learning ocean physics. The most satisfying part of my current work is enabling others. I am passionate about open, reproducible science and believe the best science is made possible by teamwork.
+
+Outside work I enjoy mountain biking, baked goods and trail running.
+
+## Background
+Before joining ACCESS-NRI in 2024, I spent six years in the United Kingdom studying Antarctic ocean ice-shelf interactions with numerical models, first as an Ocean Modeller at the [British Antarctic Survey](https://www.bas.ac.uk/) (2018–2020) and then as a faculty member at Northumbria University (2020–2024). At Northumbria I worked with [David Munday](https://www.bas.ac.uk/profile/danday/) and Prof Adrian Jenkins in the European Horizon 2020 project [TiPACCs](https://www.tipaccs.eu/), which assessed the likelihood of large and abrupt near-future changes in Antarctica's contribution to sea level caused by tipping points in the Antarctic continental shelf seas and ice sheet. Our part looked at the dynamics of an 'Ocean Tipping Point': the possibility of the Antarctic continental shelf seas switching from cold to warm states. Here's a TiPACCs primer:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/rc-1GxykCu0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
- 
-[Chris’ PhD at UNSW](https://www.unsworks.unsw.edu.au/permalink/f/5gm2j3/unsworks_51220) (Australia) focused on how Australia’s boundary currents are connected, under what mechanisms/timescales they vary and how their circulation could be explained in the future.
 
-## Supervision
-I am interested in supervising students on interesting problems using ocean models as a heuristic for us to learn more about ocean ice-shelf interactions and ocean dynamics. Please get in touch if you are interested. Mechanisms include: the [ONE Planet Doctoral Training Partnership](https://www.northumbria.ac.uk/research/postgraduate-research-degrees/studentships/one-planet-dtp/) and Northumbria University's internally funded program, both routes are possible for international students. We are also interested in enabling post-PhD research, for example we can support UKRI [FLF](https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/), Royal Society [URF](https://royalsociety.org/grants-schemes-awards/grants/university-research/?gclid=CjwKCAjw_aemBhBLEiwAT98FMlwx57u_F2vkRNpCoutwAYOA1FbkHa8mwd4zui3icD4Fxm7RJjgephoC8lUQAvD_BwE) and [IRF](https://www.ukri.org/what-we-do/developing-people-and-skills/nerc/nerc-fellowships/) programs.
+[My PhD at UNSW](https://www.unsworks.unsw.edu.au/permalink/f/5gm2j3/unsworks_51220) (2018, Australia) focused on how Australia's boundary currents are connected, under what mechanisms/timescales they vary and how their circulation could change in the future.
 
-Past experience: Jing Jin completed her PhD ("Modelling the Amery Ice Shelf") in May 2023. Affiliation: School of Geographical Sciences, University of Bristol.
+## Code and open source
+Most of my day-to-day work happens in the open on [GitHub](https://github.com/chrisb13) (around 900 contributions in the past year), mostly in the [ACCESS-NRI](https://github.com/ACCESS-NRI) and [ACCESS Community Hub](https://github.com/ACCESS-Community-Hub) organisations. Things I help look after include:
+
+* [access-om3-configs](https://github.com/ACCESS-NRI/access-om3-configs): ACCESS-OM3 MOM6-CICE6 ocean–sea ice model configurations (with optional WW3 waves and WOMBAT biogeochemistry).
+* [ACCESS-OM3](https://github.com/ACCESS-NRI/ACCESS-OM3): the ACCESS-OM3 model build (spack) configuration.
+* [access-om3-paper-1](https://github.com/ACCESS-Community-Hub/access-om3-paper-1) and [access-cm3-paper-1](https://github.com/ACCESS-Community-Hub/access-cm3-paper-1): open plotting notebooks and discussion for the ACCESS-OM3 and ACCESS-CM3 model description/evaluation papers.
+* [access-model-mkfigs](https://github.com/ACCESS-NRI/access-model-mkfigs): evaluation figure workflow tools for ACCESS model paper repositories.
+* [decoding-om3](https://github.com/ACCESS-Community-Hub/decoding-om3): an open-source project to fearlessly peer inside OM3 (open an issue to get involved).
+
+Some older personal projects:
+
+* [mkmov](https://github.com/chrisb13/mkmov): python movie maker for NetCDF files.
+* [mkpaper](https://github.com/chrisb13/mkpaper): python library for compiling a PDF or Word doc of figures.
+* [imgtrkr](https://github.com/chrisb13/imgtrkr): python package to record (and find) how a PNG image was created.
+* [BUILD_CONFIG_NEMO](https://github.com/chrisb13/BUILD_CONFIG_NEMO): Fortran tools to create a regional configuration of NEMO (fork of [nicojourdain/BUILD_CONFIG_NEMO](https://github.com/nicojourdain/BUILD_CONFIG_NEMO)).
+
+## Students
+PhD students interested in ocean modelling and research software engineering are encouraged to apply to the [ACCESS-NRI PhD Internship Program](https://www.access-nri.org.au/phd-internship-program/). It offers enrolled PhD students a 3-month placement working on climate model development, testing and release, matched with a project and mentors at ACCESS-NRI. Please get in touch if you are interested in working with the Ocean Model Team.
+
+Past supervision: Jing Jin completed her PhD ("Modelling the Amery Ice Shelf") in May 2023. Affiliation: School of Geographical Sciences, University of Bristol.
 
 ## Online media
 
-[Google Scholar profile](https://scholar.google.com.au/citations?user=8eGy7tgAAAAJ&hl=en) 
+[ACCESS-NRI profile](https://www.access-nri.org.au/person/christopher-bull/)
 
-[Orcid profile](http://orcid.org/0000-0001-8362-3446) 
+[GitHub](https://github.com/chrisb13)
 
-[GitHub](https://github.com/chrisb13) 
+[Orcid profile](https://orcid.org/0000-0001-8362-3446)
 
-[Twitter](https://twitter.com/ChrisBullOceanO) 
+[Google Scholar profile](https://scholar.google.com.au/citations?user=8eGy7tgAAAAJ&hl=en)
 
-[Northumbria University profile](https://researchportal.northumbria.ac.uk/en/researchers/christopher-bull(ce94d5ca-b114-416e-9a2d-9559b33e6f30).html)
+[X/Twitter](https://x.com/ChrisBullOceanO)
 
 ## Contact
-e: christopher.bull@northumbria.ac.uk
+e: chris.bull@anu.edu.au
 
-t: [@ChrisBullOceanO](https://twitter.com/ChrisBullOceanO)
+t: [@ChrisBullOceanO](https://x.com/ChrisBullOceanO)
 
 <a href="/images/about_me_picture.jpg"><img src="/images/about_me_picture.jpg"></a>
 
